@@ -1,3 +1,5 @@
+import { useState } from "react";
+
 function LoginScreen(){
     const [email, setEmail] = useState("");
     const [senha, setSenha] = useState("");
@@ -31,6 +33,10 @@ function LoginScreen(){
                 <br /><br />
 
                 <button type="submit">Entrar</button>
+                <div></div>
+                <button type="submit">Esqueci minha senha</button>
+                <div></div>
+                <button type="submit">Cadastrar</button>
                     </form>
         </div>
     );
